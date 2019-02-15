@@ -50,3 +50,48 @@ In addition to these fields, the class has the following constructors and method
     10. _toString()_ to return a neatly formatted string that contains all the information stored in the instance fields.
 
 Valid values for category include "T-Shirt", "Sweatshirt", and "Stuffed Animal", as well as any additional category you choose to support. If invalid values are entered, an error message must be printed and the category instance field must be set to "UNKNOWN". 
+
+<table>
+<tr><td align="center">Merchandise</td></tr>
+<tr><td>
+-id : long<br>
+-category : String<br>
+-description : String<br>
+-price : double<br>
+-inStock : boolean<br>
+</tr></td>
+<tr><td>
++Merchandise(String, String, String, double, boolean)<br>
++setPrice(double) +setInstock(boolean)<br>
++getId() : String<br>
++getCategory() : String<br>
++getDescription() : String<br>
++getPrice() : double<br>
++getInstock() : boolean<br>
++toString() : String<br>
+</td></tr>
+</table>
+
+3. Develop class AmusementPark that keeps track of tickets and gift shop inventory. The AmusementPark uses two ArrayLists to store Ticket and Merchandise objects. The AmusementPark provides several methods to add merchandise to the gift shop and to access merchandise. The following UML diagram describes the class, the constructor, and the methods:
+
+<table>
+<tr><td align="center">AmusementPark</td></tr>
+<tr><td>
+-tickets : ArrayList&lt;Ticket&gt;<br>
+-merchandise : ArrayList&lt;Merchandise&gt;<br>
+-name : String
+</tr></td>
+<tr><td>
++AmusementPark(String)<br>
++getName() : String +getTicketDates() : ArrayList&lt;Date&gt;<br>
++getTickets(Date date) : int<br>
++getTicket(long id) : Ticket<br>
++getMerchandise() : ArrayList&lt;Merchandise&gt;<br>
++getMerchandise(String category) : ArrayList&lt;Merchandise&gt;<br>
++getMerchandise(long id) : Merchandise<br>
++addTicket(Ticket)<br>
++addMerchandise(Merchandise)<br>
++buyMerchandise(String id)<br>
++buyTicket(String id)
+</td></tr>
+</table>
