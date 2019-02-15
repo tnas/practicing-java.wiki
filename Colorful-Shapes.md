@@ -23,3 +23,27 @@
 5. The class has to override the object's _toString()_ method in order to return a string representation of the Oval instance variables as: the Oval in (10 ,10) it's width is 80 it's height is 90 it's colour is red. 
 6. Implement any methods that are needed. 
 
+**Part 2.5:** Develop a public class Rectangle to the following specifications: 
+1. The class inherits the Shape class. 
+2. The class has the following private instance variables: point p2, myColour as string, counterR as an integer which keeps one copy for all instantiated object's of rectangle and counts their numbers. 
+3. The class has a multi-argument constructor that creates and sets the values of it's instance variables to the given values. It should invoke it's super-class constructor. Rectangle (Point p1, Point p2, String colourName). 
+4. The class has the getter and setter methods for the private instance variables counter. 
+5. The class has to override the object's _toString()_ method in order to return a string representation of the Rectangle instance variables as: The Rectangle starts at (0 , 0) and end at (100 , 100) it's colour is green.
+6. Implement any methods that are needed. 
+
+**Part 2.6:** Develop a public class MyShapes to the following specifications:
+1. The class has one private instance variables HashMapMyShapes, which represents the collection of shapes from class Shape and it's subclasses.
+2. The class has a zero-argument constructor that creates it's instance variable myShapes.
+3. The class has the method void addOval (Oval oval). It creates the key for the Oval object by concatenating it's type and it's counter , and then it adds the Oval object into the MyShapes collection.
+4. The class has the method void addRectangle( Rectangle rectangle). It creates the key of the Rectangle object by concatenating it's type and it's counter, and then it adds the Rectangle object into the MyShapes collection.
+5. The class has the method String showShapes(), which returns a string representation for all shapes in the collection or a message "There are no shapes in the collection" if the collection is empty.
+6. The class has the method void SaveShapesInFile(), which saves a string representation for all shapes in the collection in a file on your PC or a message "There are no shapes in the collection" if the collection is empty. 
+7. Implement any methods that are needed.
+
+**Part 2.7:** Develop a public class TestMain to the following specifications: 
+1. The class has a static main method. 
+2. The class instantiate the MyShapes class. 
+the class has to fill MyShapes instance object by reading the values from the user, the student should design an appropriate menu to allow the user to enter the object's of Ovals and Rectangles. It should check whether the type of 3. The Shape is Oval or Rectangle and then it should use the corresponding methods that are needed to add the object's into myShapes object. 
+4. The data of the shapes includes the following, For Oval:the type of the object followed by the point P1 coordinates width, height and colour. For Rectangle:the type of the object followed by the point P1 and P2 coordinates, and it's colour. 
+5. It should display on the screen the shapes in MyShapes and the number of Rectangle and Oval object's. 
+6. Implement any methods that are needed.
