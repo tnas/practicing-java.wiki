@@ -128,3 +128,9 @@ Your program should handle input errors gracefully. For example, if a particular
 1. All accessor methods in AmusementPark must create a new ArrayList to copy objects into the new list. This requires loops to access objects from the corresponding instance fields and adding them to the new ArrayList.
 2. Proper error handling is essential for this project.
 3. Javadoc must be used to document AmusementPark, Ticket, and Merchandise.
+
+**Submission Requirements:** Your project submission should have four files for this assignment.
+1. Ticket.java - The Ticket class,
+2. Merchandise.java - The Merchandise class,
+3. AmusementPark.java - The AmusementPark class,
+4. AmusementParkTester.java - A driver program for testing your AmusementPark class.
