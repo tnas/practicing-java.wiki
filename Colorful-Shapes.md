@@ -1,5 +1,11 @@
 ## Assignment
 
+**Part 1: In this part you are required to specify the version of JDK and IDE that you will use to solve this assignment.**
+
+***
+
+**Part 2: Write the following programs according to the following specifications in your project.**
+
 **Part 2.1:** Develop an interface Colourful to the following specifications: It includes one public method _assignMyColour(String color)_. When this method is implemented, it should set the color of its object by the given value as its argument.
 
 **Part 2.2:** Develop a public class point to the following specifications:
