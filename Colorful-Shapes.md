@@ -50,23 +50,27 @@ the class has to fill MyShapes instance object by reading the values from the us
 
 ***
 
-**Part 3: Answer all the following questions regarding to above classes specifications: **
+**Part 3: Answer all the following questions regarding to above classes specifications:**
 
 **Part 3.1:** What if any the modifications are needed, if the following methods are added to the Colourful Interface? Explain your answer.
 ```
 void makeItCyan(); 
 void makeItGreen();
 ```
+**ANSWER:** _In a general way, adding the two above methods in the Colourful interface would imply that every class that implements such an interface would need to be modified by adding the same corresponding methods. Considering the developed project, the impact of any modification like that would not affect the class Shape directly since it is an abstract class.  However, the effect of such modifications would be propagated to each subclass of the Shape class, that is, Oval and Rectangle classes. Those two classes would have to implement the two new methods._
+
 
 **Part 3.2:** How did you deal with the method _public void assignMyColour(StringcolourName)_ in each of the shapes, Oval and Rectangle classes? Explain your answer.
+**ANSWER:** _It was necessary implementing (overriding) that method in each of the shapes classes._
 
 **Part 3.3:** Is it legal to write the following statements in the TestMain class? Explain your answer. 
 ```
 Shape shape1;
 Shape shape2 = new Shape();
 ```
+**ANSWER:** _Considering compile errors, the first statement is not illegal. However, it is prone to throw runtime exceptions like a NullPointerException since the shape1 variable is not instantiated, that is, its value is null. On the other hand, the second statement is illegal and produces a compile error. That error is reported because the Shape class is an abstract class and, for this reason, it cannot be instantiated._
 
 **Part 3.4:** What is the relationship between the following classes?
 Point class and Shape class 
 Oval class and Shape class 
-
+**ANSWER:** _Point and Shape classes are related by means of a relation of composition. A Shape object is composed of a Point object. On the other hand, Oval and Shape classes are related by a relation of inheritance. The Oval class is a subclass of the Shape class._
