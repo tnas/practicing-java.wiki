@@ -47,3 +47,26 @@ the class has to fill MyShapes instance object by reading the values from the us
 4. The data of the shapes includes the following, For Oval:the type of the object followed by the point P1 coordinates width, height and colour. For Rectangle:the type of the object followed by the point P1 and P2 coordinates, and it's colour. 
 5. It should display on the screen the shapes in MyShapes and the number of Rectangle and Oval object's. 
 6. Implement any methods that are needed.
+
+***
+
+**Part 3: Answer all the following questions regarding to above classes specifications: **
+
+**Part 3.1:** What if any the modifications are needed, if the following methods are added to the Colourful Interface? Explain your answer.
+```
+void makeItCyan(); 
+void makeItGreen();
+```
+
+**Part 3.2:** How did you deal with the method _public void assignMyColour(StringcolourName)_ in each of the shapes, Oval and Rectangle classes? Explain your answer.
+
+**Part 3.3:** Is it legal to write the following statements in the TestMain class? Explain your answer. 
+```
+Shape shape1;
+Shape shape2 = new Shape();
+```
+
+**Part 3.4:** What is the relationship between the following classes?
+Point class and Shape class 
+Oval class and Shape class 
+
