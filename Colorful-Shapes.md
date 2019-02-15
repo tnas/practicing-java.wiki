@@ -50,7 +50,7 @@ the class has to fill MyShapes instance object by reading the values from the us
 
 ***
 
-**Part 3: Answer all the following questions regarding to above classes specifications:**
+**Part 3: Answer all the following questions regarding the above classes specifications:**
 
 **Part 3.1:** What if any the modifications are needed, if the following methods are added to the Colourful Interface? Explain your answer.
 ```
@@ -61,6 +61,7 @@ void makeItGreen();
 
 
 **Part 3.2:** How did you deal with the method _public void assignMyColour(StringcolourName)_ in each of the shapes, Oval and Rectangle classes? Explain your answer.
+
 **ANSWER:** _It was necessary implementing (overriding) that method in each of the shapes classes._
 
 **Part 3.3:** Is it legal to write the following statements in the TestMain class? Explain your answer. 
@@ -73,4 +74,5 @@ Shape shape2 = new Shape();
 **Part 3.4:** What is the relationship between the following classes?
 Point class and Shape class 
 Oval class and Shape class 
+
 **ANSWER:** _Point and Shape classes are related by means of a relation of composition. A Shape object is composed of a Point object. On the other hand, Oval and Shape classes are related by a relation of inheritance. The Oval class is a subclass of the Shape class._
