@@ -1,4 +1,4 @@
-## Assignment
+## Assignment ([pt_BR](https://github.com/tnas/practicing-java/wiki/Rastreador-de-Crescimento-Vegetal))
 
 Define the following arrays at the beginning of your main method. The code can be copied and pasted into your program as is. They are integer arrays of length 12 and are initialized with the data we will be using later on. These arrays store the average temperature and rainfall in San Francisco, for months 0 to 11, representing January to December respectively:
 
