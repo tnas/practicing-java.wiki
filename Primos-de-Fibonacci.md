@@ -1,1 +1,3 @@
 Dado um valor limite lim, faça um programa que calcule a soma dos termos de uma sequência S até que seja o mais próximo possível ou igual a lim. Os termos   de   S   são   obtidos   a   partir   da   seleção   dos   termos   primos   da sequência de Fibonacci. A sequência de Fibonacci é dada por: 1, 1, 2, 3, 5, 8, 13,....  O seu programa deve calcular e exibir a sequência de termos de S, cuja soma total é menor ou igual a lim.  Assim, por exemplo, para lim = 25, os números a serem exibidos pelo seu programa devem ser aqueles em negrito (nas lacunas cinzas) da sequência de Fibonacci, ilustrado na tabela abaixo.
+
+![](https://github.com/tnas/practicing-java/blob/master/wiki/images/primos-fibonacci.png)
