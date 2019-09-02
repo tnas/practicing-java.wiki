@@ -3,6 +3,7 @@ positivos de exatamente 5 algarismos cada. Faça um programa que calcule a dist�
 como entrada e pedir novos números até que eles sejam positivos e possuam exatamente 5 algarismos. Dados os dois números de 5 algarismos cada, o seu programa deve imprimir a distância de Hamming entre eles.
 
 **Entrada:** 2 números inteiros positivos e exatamente com 5 algarismos cada.
+
 **Saída:** A distância de Hamming entre eles.
 
 **Exemplo de Entrada:**
