@@ -8,28 +8,28 @@ como entrada e pedir novos números até que eles sejam positivos e possuam exat
 
 **Exemplo de Entrada:**
 
-23872 33862
+`23872 33862`
 
 **Exemplo de Saída:**
 
-Distancia de Hamming entre 23872 e 33862: 2
+`Distancia de Hamming entre 23872 e 33862: 2`
 
 **Exemplo de Entrada:**
 
-40 20
+`40 20`
 
-22222 22221
+`22222 22221`
 
 **Exemplo de Saída:**
 
-Distancia de Hamming entre 22222 e 22221: 4
+`Distancia de Hamming entre 22222 e 22221: 4`
 
 **Exemplo de Entrada:**
 
--1111 11111
+`-1111 11111`
 
-11111 55555
+`11111 55555`
 
 **Exemplo de Saída:**
 
-Distancia de Hamming entre 11111 e 55555: 5
+`Distancia de Hamming entre 11111 e 55555: 5`
