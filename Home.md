@@ -14,6 +14,7 @@
 12. [String na Matriz](https://github.com/tnas/practicing-java/wiki/String-na-Matriz)
 13. [Propriedade dos Milhares](https://github.com/tnas/practicing-java/wiki/Propriedade-dos-Milhares)
 14. [Fatores Primos](https://github.com/tnas/practicing-java/wiki/Fatores-Primos)
+15. [Máximo Divisor Comum](https://github.com/tnas/practicing-java/wiki/M%C3%A1ximo-Divisor-Comum)
 
 # Atividades para a Prática de Programação
 
