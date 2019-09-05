@@ -12,6 +12,7 @@
 10. [Diferenças de Textos](https://github.com/tnas/practicing-java/wiki/Diferen%C3%A7a-de-Textos)
 11. [Intercalação de Pares e Ímpares](https://github.com/tnas/practicing-java/wiki/Intercala%C3%A7%C3%A3o-de-Pares-e-%C3%8Dmpares)
 12. [String na Matriz](https://github.com/tnas/practicing-java/wiki/String-na-Matriz)
+13. [Propriedade dos Milhares](https://github.com/tnas/practicing-java/wiki/Propriedade-dos-Milhares)
 
 # Atividades para a Prática de Programação
 
