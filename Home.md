@@ -13,6 +13,7 @@
 11. [Intercalação de Pares e Ímpares](https://github.com/tnas/practicing-java/wiki/Intercala%C3%A7%C3%A3o-de-Pares-e-%C3%8Dmpares)
 12. [String na Matriz](https://github.com/tnas/practicing-java/wiki/String-na-Matriz)
 13. [Propriedade dos Milhares](https://github.com/tnas/practicing-java/wiki/Propriedade-dos-Milhares)
+14. [Fatores Primos](https://github.com/tnas/practicing-java/wiki/Fatores-Primos)
 
 # Atividades para a Prática de Programação
 
