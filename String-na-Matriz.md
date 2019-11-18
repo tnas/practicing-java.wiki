@@ -2,6 +2,6 @@ Elabore um programa que leia do teclado uma matriz quadrada deordem n (n <= 50),
 
 **Entrada:** a ordem n da matriz (n <= 50), a string na próxima linha e a matriz nas linhas seguintes.
 
-**Saída:  **imprimir a  string, seguida da matriz, seguida das mensagens indicando as linhas e colunas que a  string  ocorre, se houver. Escrever a mensagem como nos exemplos dados.
+**Saída:** Imprimir a  string, seguida da matriz, seguida das mensagens indicando as linhas e colunas que a  string  ocorre, se houver. Escrever a mensagem como nos exemplos dados.
 
 ![](https://github.com/tnas/practicing-java/blob/master/wiki/images/matriz-saida.png)
